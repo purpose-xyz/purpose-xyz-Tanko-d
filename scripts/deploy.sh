@@ -5,7 +5,7 @@ echo "🚀 Starting Tanko Registry deployment to Testnet..."
 
 # Ensure we are running this from the root of the project
 if [ ! -d "contracts/tanko-registry" ]; then
-  echo "❌ Error: Please run this script from the root 'Tanko-d' directory."
+  echo "❌ Error: Please run this script from the root 'purpose-xyz-Tanko-d' directory."
   exit 1
 fi
 

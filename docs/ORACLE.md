@@ -558,8 +558,8 @@ curl -X POST http://localhost:3001/api/v1/oracle/update
 ## Support & Feedback
 
 For issues or feature requests:
-- GitHub Issues: https://github.com/LangSharp/Tanko-d/issues
-- Discussion: https://github.com/LangSharp/Tanko-d/discussions
+- GitHub Issues: https://github.com/purpose-xyz/purpose-xyz-Tanko-d/issues
+- Discussion: https://github.com/purpose-xyz/purpose-xyz-Tanko-d/discussions
 - Documentation: See `./docs` directory
 
 ## References

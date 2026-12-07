@@ -15,7 +15,7 @@ This document outlines how maintainers can reproduce the deployment of the `tank
 
 ## Automated Deployment (Recommended)
 
-You can deploy and initialize the contract automatically using the provided bash script. From the root of the `Tanko-d` repository, run:
+You can deploy and initialize the contract automatically using the provided bash script. From the root of the `purpose-xyz-Tanko-d` repository, run:
 
 ```bash
 chmod +x scripts/deploy.sh
